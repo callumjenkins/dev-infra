@@ -2,7 +2,7 @@
 
 # Start backend and redis services in the background
 echo "Starting local services..."
-docker compose up -d redis mongodb pubsub-emulator
+docker compose up -d postgres redis mongodb pubsub-emulator
 
 # Check if services started successfully
 if [ $? -eq 0 ]; then
